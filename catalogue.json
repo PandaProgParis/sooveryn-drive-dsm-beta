@@ -1,0 +1,35 @@
+{
+  "packages": [
+    {
+      "package": "SooverynDrive",
+      "version": "0.2.0-0012",
+      "dname": "Sooveryn Drive",
+      "desc": "Sauvegarde en continu des dossiers de vos PC sur ce NAS, en clair dans votre dossier, avec leurs versions.",
+      "changelog": "",
+      "link": "https://github.com/PandaProgParis/sooveryn-drive-dsm-beta/releases/download/v0.2.0-0012/SooverynDrive-0.2.0-0012.spk",
+      "md5": "69561ad94eebc6dbe4e87b41df12e59b",
+      "size": 3450880,
+      "maintainer": "Sooveryn",
+      "maintainer_url": "https://github.com/PandaProgParis/sooveryn-drive-dsm-beta",
+      "distributor": "Sooveryn",
+      "distributor_url": "https://github.com/PandaProgParis/sooveryn-drive-dsm-beta",
+      "deppkgs": null,
+      "conflictpkgs": null,
+      "qinst": false,
+      "qstart": true,
+      "qupgrade": true,
+      "startable": "yes",
+      "download_count": 0,
+      "recent_download_count": 0,
+      "snapshot": [],
+      "thumbnail": [
+        "https://pandaprogparis.github.io/sooveryn-drive-dsm-beta/icon_72.png",
+        "https://pandaprogparis.github.io/sooveryn-drive-dsm-beta/icon_256.png"
+      ],
+      "thumbnail_retina": [
+        "https://pandaprogparis.github.io/sooveryn-drive-dsm-beta/icon_256.png",
+        "https://pandaprogparis.github.io/sooveryn-drive-dsm-beta/icon_256.png"
+      ]
+    }
+  ]
+}
