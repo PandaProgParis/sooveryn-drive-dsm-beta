@@ -1,4 +1,4 @@
-# Sooveryn Drive — beta
+# Sooveryn Drive - beta
 
 Source de paquets Synology et flux de mises à jour de la beta de Sooveryn Drive.
 
